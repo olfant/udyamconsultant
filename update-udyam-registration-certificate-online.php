@@ -5,9 +5,9 @@
       <meta charset="UTF-8">
       <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
       <meta http-equiv="X-UA-Compatible" content="ie=edge">
-      <title>Update Udyam Registration Certificate Online | Edit MSME Details</title>
-      <meta name="description" content="Update Udyam Registration Online when your business information changes. Edit details such as address, business activity, investment or turnover on your certificate.">
-      <meta name="keywords" content="Edit Udyam Registration Certificate, Update Udyam Registration Details, Modify Udyam Certificate, Change MSME Udyam Information, Update Udyam Certificate Online, Edit MSME Certificate, Udyam Registration Correction, Update Business Details Udyam, Revise Udyam Certificate, Change Udyam Registration Details">
+      <title>Update Udyam Registration Online | Edit MSME Details</title>
+      <meta name="description" content="Update or Edit your Business Name, address, Activity, or Mobile Number on your Udyam Registration Certificate with expert Udyam consultant support.">
+      <meta name="keywords" content="Update Udyam registration, edit Udyam details online, Udyam certificate correction, change business name in Udyam, change address in Udyam, update MSME details, modify Udyam registration, Edit Udyam">
       <link rel="canonical" href="<?php echo $baseUrl; ?>update-udyam-registration-certificate-online.php" />
       <link rel="icon" href="/assets/img/favicon-udyam-registration.png" type="image/gif" sizes="16x16">
       <link rel="stylesheet" href="/assets/css/bootstrap.min.css">
@@ -17,8 +17,8 @@
       <meta name="author" content="UdyamGov">
       <meta name="robots" content="index, follow">
       <meta name="theme-color" content="#385067">
-      <meta property="og:title" content="Update Udyam Registration Certificate Online | Edit MSME Details" />
-      <meta property="og:description" content="Update Udyam Registration Online when your business information changes. Edit details such as address, business activity, investment or turnover on your certificate." />
+      <meta property="og:title" content="Update Udyam Registration Online | Edit MSME Details" />
+      <meta property="og:description" content="Update or Edit your Business Name, address, Activity, or Mobile Number on your Udyam Registration Certificate with expert Udyam consultant support." />
       <meta property="og:url" content="<?php echo $baseUrl; ?>update-udyam-registration-certificate-online.php" />
       <meta property="og:type" content="website" />
       <meta property="og:image" content="<?php echo $baseUrl; ?>assets/img/favicon-udyam-registration.png" />
@@ -27,8 +27,8 @@
          {
             "@context": "https://schema.org",
             "@type": "WebPage",
-            "name": "Update Udyam Registration Certificate Online | Edit MSME Details",
-            "description": "Update Udyam Registration Online when your business information changes. Edit details such as address, business activity, investment or turnover on your certificate.",
+            "name": "Update Udyam Registration Online | Edit MSME Details",
+            "description": "Update or Edit your Business Name, address, Activity, or Mobile Number on your Udyam Registration Certificate with expert Udyam consultant support.",
             "url": "<?php echo $baseUrl; ?>update-udyam-registration-certificate-online.php",
             "potentialAction": {
                "@type": "Action",
@@ -90,8 +90,8 @@
          {
             "@context": "https://schema.org/",
             "@type": "Product",
-            "name": "Update Udyam Registration Certificate Online | Edit MSME Details",
-            "description": "Update Udyam Registration Online when your business information changes. Edit details such as address, business activity, investment or turnover on your certificate.",
+            "name": "Update Udyam Registration Online | Edit MSME Details",
+            "description": "Update or Edit your Business Name, address, Activity, or Mobile Number on your Udyam Registration Certificate with expert Udyam consultant support.",
             "review": {
             "@type": "Review",
             "reviewRating": {

@@ -5,9 +5,9 @@
       <meta charset="UTF-8">
       <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
       <meta http-equiv="X-UA-Compatible" content="ie=edge">
-      <title>Download Udyam Certificate PDF | Print MSME Registration Certificate</title>
-      <meta name="description" content="Download your Udyam Registration Certificate in PDF format or print a copy online. Use your Udyam details to retrieve and access your certificate whenever required.">
-      <meta name="keywords" content="Edit Udyam Registration Certificate, Print Udyam Registration Details, Modify Udyam Certificate, Change MSME Udyam Information, Print Udyam Certificate Online, Edit MSME Certificate, Udyam Registration Correction, Update Business Details Udyam, Revise Udyam Certificate, Change Udyam Registration Details">
+      <title>Udyam Certificate Download - Print MSME Certificate PDF</title>
+      <meta name="description" content="Download & Print your Udyam Certificate Online, use URN and Mobile Number. Get simple step-by-step help from Udyam Consultant.">
+      <meta name="keywords" content="Udyam certificate download, print Udyam certificate, download MSME certificate PDF, Udyam certificate print online, Udyam registration certificate download">
       <link rel="canonical" href="<?php echo $baseUrl; ?>update-udyam-registration-certificate-online.php" />
       <link rel="icon" href="/assets/img/favicon-udyam-registration.png" type="image/gif" sizes="16x16">
       <link rel="stylesheet" href="/assets/css/bootstrap.min.css">
@@ -17,8 +17,8 @@
       <meta name="author" content="UdyamGov">
       <meta name="robots" content="index, follow">
       <meta name="theme-color" content="#385067">
-      <meta property="og:title" content="Download Udyam Certificate PDF | Print MSME Registration Certificate" />
-      <meta property="og:description" content="Download your Udyam Registration Certificate in PDF format or print a copy online. Use your Udyam details to retrieve and access your certificate whenever required." />
+      <meta property="og:title" content="Udyam Certificate Download - Print MSME Certificate PDF" />
+      <meta property="og:description" content="Download & Print your Udyam Certificate Online, use URN and Mobile Number. Get simple step-by-step help from Udyam Consultant." />
       <meta property="og:url" content="<?php echo $baseUrl; ?>update-udyam-registration-certificate-online.php" />
       <meta property="og:type" content="website" />
       <meta property="og:image" content="<?php echo $baseUrl; ?>assets/img/favicon-udyam-registration.png" />
@@ -27,8 +27,8 @@
          {
             "@context": "https://schema.org",
             "@type": "WebPage",
-            "name": "Download Udyam Certificate PDF | Print MSME Registration Certificate",
-            "description": "Download your Udyam Registration Certificate in PDF format or print a copy online. Use your Udyam details to retrieve and access your certificate whenever required.",
+            "name": "Udyam Certificate Download - Print MSME Certificate PDF",
+            "description": "Download & Print your Udyam Certificate Online, use URN and Mobile Number. Get simple step-by-step help from Udyam Consultant.",
             "url": "<?php echo $baseUrl; ?>update-udyam-registration-certificate-online.php",
             "potentialAction": {
                "@type": "Action",
@@ -90,8 +90,8 @@
          {
             "@context": "https://schema.org/",
             "@type": "Product",
-            "name": "Download Udyam Certificate PDF | Print MSME Registration Certificate",
-            "description": "Download your Udyam Registration Certificate in PDF format or print a copy online. Use your Udyam details to retrieve and access your certificate whenever required.",
+            "name": "Udyam Certificate Download - Print MSME Certificate PDF",
+            "description": "Download & Print your Udyam Certificate Online, use URN and Mobile Number. Get simple step-by-step help from Udyam Consultant.",
             "review": {
             "@type": "Review",
             "reviewRating": {

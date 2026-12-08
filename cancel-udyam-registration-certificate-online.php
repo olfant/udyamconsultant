@@ -5,9 +5,9 @@
       <meta charset="UTF-8">
       <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
       <meta http-equiv="X-UA-Compatible" content="ie=edge">
-      <title>Cancel Udyam Registration Online | MSME Expert Assistance</title>
-      <meta name="description" content="Learn how to cancel your Udyam Registration, including the cancellation process, required details and important points to consider before submitting a request.">
-      <meta name="keywords" content="Cancellation Udyam Registration Online, Cancel Udyam Registration, Udyam Certificate Cancellation, Online Cancel MSME Registration, Udyam Registration Termination, Cancel Udyam Certificate Online, How to Cancel Udyam Registration, MSME Udyam Cancellation Process, Cancel Udyam Registration Portal, Terminate Udyam Certificate">
+      <title>Cancel Udyam Registration Online | Delete Udyam Status</title>
+      <meta name="description" content="Want to Cancel your Udyam Registration? Delete your MSME Record online with simple step-by-step help from Udyam Consultant.">
+      <meta name="keywords" content="cancel Udyam registration, delete Udyam registration online, cancel MSME registration, delete MSME certificate, Udyam registration cancellation process, close Udyam registration">
       <link rel="canonical" href="<?php echo $baseUrl; ?>cancel-udyam-registration-certificate-online.php" />
       <link rel="icon" href="/assets/img/favicon-udyam-registration.png" type="image/gif" sizes="16x16">
       <link rel="stylesheet" href="/assets/css/bootstrap.min.css">
@@ -17,8 +17,8 @@
       <meta name="author" content="UdyamGov">
       <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#385067">
-      <meta property="og:title" content="Cancel Udyam Registration Online | MSME Expert Assistance">
-        <meta property="og:description" content="Learn how to cancel your Udyam Registration, including the cancellation process, required details and important points to consider before submitting a request.">
+      <meta property="og:title" content="Cancel Udyam Registration Online | Delete Udyam Status">
+        <meta property="og:description" content="Want to Cancel your Udyam Registration? Delete your MSME Record online with simple step-by-step help from Udyam Consultant.">
          <meta property="og:image" content="<?php echo $baseUrl; ?>assets/img/favicon-udyam-registration.png" />
          <meta property="og:url" content="<?php echo $baseUrl; ?>cancel-udyam-registration-certificate-online.php">
          <meta property="og:type" content="website">
@@ -26,8 +26,8 @@
             {
             "@context": "https://schema.org",
             "@type": "WebPage",
-            "name": "Cancel Udyam Registration Online | MSME Expert Assistance",
-            "description": "Learn how to cancel your Udyam Registration, including the cancellation process, required details and important points to consider before submitting a request.",
+            "name": "Cancel Udyam Registration Online | Delete Udyam Status",
+            "description": "Want to Cancel your Udyam Registration? Delete your MSME Record online with simple step-by-step help from Udyam Consultant.",
             "url": "<?php echo $baseUrl; ?>cancel-udyam-registration-certificate-online.php",
             "potentialAction": {
                "@type": "Action",
@@ -85,8 +85,8 @@
     {
       "@context": "https://schema.org/",
       "@type": "Product",
-      "name": "Cancel Udyam Registration Online | MSME Expert Assistance",
-      "description": "Learn how to cancel your Udyam Registration, including the cancellation process, required details and important points to consider before submitting a request.",
+      "name": "Cancel Udyam Registration Online | Delete Udyam Status",
+      "description": "Want to Cancel your Udyam Registration? Delete your MSME Record online with simple step-by-step help from Udyam Consultant.",
       "review": {
         "@type": "Review",
         "reviewRating": {

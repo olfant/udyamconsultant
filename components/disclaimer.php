@@ -136,7 +136,7 @@
                     <div class="disclaimer-number">01</div>
                     <p>
                         <strong>Purpose:</strong>
-                        udyamconsultant.com helps users connect with experts based on the information they submit. It is a platform for locating professionals and is not a provider of official government services or government advice.
+                        <a href="http://udyamconsultant.com">udyamconsultant.com</a> offers consulting services as a privately owned professional service that guides clients with documentation, correction forms, application filing, and after-registration support, for which we charge a nominal service charge. Please read the <a href="https://udyamconsultant.com/terms-and-condition.php" target="_blank" rel="noopener noreferrer">terms and conditions</a> before using the website or submitting any information.
                     </p>
                 </div>
 
@@ -144,7 +144,7 @@
                     <div class="disclaimer-number">02</div>
                     <p>
                         <strong>Disclaimer:</strong>
-                        udyamconsultant.com, its owners, partners, and employees are not experts in Udyam-related matters. We do not offer government services, official government assistance, or professional advice.
+                        We are a <b>private website, not a government portal</b>. We are not connected to the Government of India or the Ministry of MSME. Official Udyam Registration is <b>free</b> at udyamregistration.gov.in. Our fee is only for consultancy and support.
                     </p>
                 </div>
 
@@ -152,7 +152,7 @@
                     <div class="disclaimer-number">03</div>
                     <p>
                         <strong>Independent Experts:</strong>
-                        The experts available through our platform operate independently. If any expert provides inaccurate, misleading, or false information, udyamconsultant.com will not be held responsible for such information. However, if you come across any such claims, please notify us so that appropriate action can be taken.
+                        Our team is made up of independent experts who guide you with Udyam Registration and MSME paperwork. They are <b>not government employees</b> and do not work for any government department. The final approval and certificate always come from the official government Portal.
                     </p>
                 </div>
 
@@ -160,34 +160,18 @@
                     <div class="disclaimer-number">04</div>
                     <p>
                         <strong>Udyam Information Form:</strong>
-                        The "Udyam Information Form" is a private form created by udyamconsultant.com. It is not an official government form. The form is intended to collect client information and help our experts better understand the customer's requirements.
+                        Your information will only be used to contact, help, and complete your application. Submitting the form does not mean your registration is complete.
                     </p>
                 </div>
 
                 <div class="disclaimer-item">
                     <div class="disclaimer-number">05</div>
                     <p>
-                        <strong>B2B Consultancy Service:</strong>
-                        Our primary service is to connect users with suitable and trustworthy experts. We do not directly provide assistance regarding matters for which the experts associated with our platform offer consultancy services.
+                        <strong>Consultancy Service:</strong>
+                        Our service is mainly for business owners, startups, shopkeepers, and small enterprises. It is an optional, paid service for people who want help.
                     </p>
                 </div>
-
-                <div class="disclaimer-item">
-                    <div class="disclaimer-number">06</div>
-                    <p>
-                        <strong>Not Legal Advice:</strong>
-                        The information provided on our website is intended for general informational purposes only and should not be treated or relied upon as legal advice.
-                    </p>
-                </div>
-
-                <div class="disclaimer-item">
-                    <div class="disclaimer-number">07</div>
-                    <p>
-                        <strong>Private Organization:</strong>
-                        udyamconsultant.com is a privately operated website and is not a government entity, department, or official government portal. By using our website, you acknowledge that we are a private organization providing services to connect users with third-party experts. By submitting the UDYAM Information Form through our website, you provide us with irrevocable permission to share a copy of the UDYAM Information Form, along with the information contained in it, with UDYAM Matters Experts for the purpose of facilitating the services selected by you.
-                    </p>
-                </div>
-
+                
             </div>
         </div>
 

@@ -5,9 +5,9 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
         <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-        <title>Udyam Re-Registration Online | Udyog Aadhaar Migration</title>
-        <meta name="description" content="Convert your existing Udyog Aadhaar to Udyam Registration through a simple online process. Complete your migration and receive the Udyam Certificate" />
-        <meta name="keywords" content="Re-apply for Udyam Registration, Re-register Udyam Online, Renew Udyam Certificate, Reapply MSME Registration, Udyam Re-registration Process, Apply Again for Udyam Registration, Update Udyam Registration, Re-register Udyam Certificate Online, MSME Udyam Re-registration, Online Reapply for Udyam Certificate">
+        <title>Udyam Re-Registration Online | Migrate Udyog Aadhaar</title>
+        <meta name="description" content="Migrate Udyog Aadhaar to Udyam Registration. Complete your MSME Re-Registration Online with expert help from Udyam Consultant." />
+        <meta name="keywords" content="Udyam re-registration, Udyog Aadhaar to Udyam, Udyog Aadhaar renewal, Udyam renewal online, MSME re-registration, migrate Udyog Aadhaar to Udyam">
         <link rel="canonical" href="<?php echo $baseUrl; ?>udyam-re-registration-certificate-online.php" />
         <link rel="icon" href="/assets/img/favicon-udyam-registration.png" type="image/gif" sizes="16x16" />
         <link rel="stylesheet" href="/assets/css/bootstrap.min.css" />
@@ -17,8 +17,8 @@
         <meta name="author" content="UdyamGov">
         <meta name="robots" content="index, follow">
         <meta name="theme-color" content="#385067">
-        <meta property="og:title" content="Udyam Re-Registration Online | Udyog Aadhaar Migration">
-        <meta property="og:description" content="Convert your existing Udyog Aadhaar to Udyam Registration through a simple online process. Complete your migration and receive the Udyam Certificate">
+        <meta property="og:title" content="Udyam Re-Registration Online | Migrate Udyog Aadhaar">
+        <meta property="og:description" content="Migrate Udyog Aadhaar to Udyam Registration. Complete your MSME Re-Registration Online with expert help from Udyam Consultant.">
         <meta property="og:image" content="<?php echo $baseUrl; ?>assets/img/favicon-udyam-registration.png">
         <meta property="og:url" content="<?php echo $baseUrl; ?>udyam-re-registration-certificate-online.php">
         <meta property="og:type" content="website">
@@ -27,8 +27,8 @@
             {
             "@context": "https://schema.org",
             "@type": "WebPage",
-            "name": "Udyam Re-Registration Online | Udyog Aadhaar Migration",
-            "description": "Convert your existing Udyog Aadhaar to Udyam Registration through a simple online process. Complete your migration and receive the Udyam Certificate",
+            "name": "Udyam Re-Registration Online | Migrate Udyog Aadhaar",
+            "description": "Migrate Udyog Aadhaar to Udyam Registration. Complete your MSME Re-Registration Online with expert help from Udyam Consultant.",
             "url": "<?php echo $baseUrl; ?>udyam-re-registration-certificate-online.php",
             "potentialAction": {
             "@type": "Action",
@@ -86,8 +86,8 @@
             {
             "@context": "https://schema.org/",
             "@type": "Product",
-            "name": "Udyam Re-Registration Online | Udyog Aadhaar Migration",
-            "description": "Convert your existing Udyog Aadhaar to Udyam Registration through a simple online process. Complete your migration and receive the Udyam Certificate",
+            "name": "Udyam Re-Registration Online | Migrate Udyog Aadhaar",
+            "description": "Migrate Udyog Aadhaar to Udyam Registration. Complete your MSME Re-Registration Online with expert help from Udyam Consultant.",
             "review": {
                 "@type": "Review",
                 "reviewRating": {

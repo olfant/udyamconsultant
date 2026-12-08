@@ -507,12 +507,7 @@ if ((isset($_POST['form_id']) && $_POST['form_id'] == 'forgot_udyam_registration
     $result               = $conn->query($sql);
     $row                  = $result->fetch_assoc();
     $product_price        = $row["product_price"];
-    // $product_price        = $row["product_price"];
-    if ($_POST['udyam_uam_payment'] == "Udyam Number") {
-        $product_price = 649;
-    } elseif ($_POST['udyam_uam_payment'] == "Udyog Aadhar") {
-        $product_price = 1349;
-    }
+
     $sql = " INSERT INTO $table ( form_name, applicant_name, mobile_number, email_id,total_amount, payment_status,order_id, terms_of_service )
             VALUES ( '" . $_POST["form_name"] . "', '" . $_POST["applicant_name"] . "', '" . $_POST["mobile_number"] . "', '" . $_POST["email_id"] . "','" . $product_price . "', '" . $payment_status . "', '" . $orderId . "','Checked')
         ";
