@@ -270,61 +270,6 @@ while ($row = $result->fetch_assoc())
    </div>
 </div>
 
-<div class="col-lg-3 d-flex align-items-stretch"style="margin-bottom:40px;">
-   <div class="card mx-auto card-shadow">
-      <a href="./how-to-apply-for-udyam-registration-for-service-sector.php" alt="How to Apply for Udyam Registration for Service Sector"><img src="../assets/image/how-to-apply-for-udyam-registration-for-service-sector.png" alt="How to Apply for Udyam Registration for Service Sector" class="card-img-top">
-      <div class="card-body">
-         <h5 class="card-title">How to Apply for Udyam Registration for Service Sector</h5>
-         <p class="card-text">Apply for Udyam Registration for your service sector business online with ease. Learn the step-by-step process, required documents, eligibility criteria, and benefits for MSMEs in India.</p>
-         <a href="./how-to-apply-for-udyam-registration-for-service-sector.php" alt="How to Apply for Udyam Registration for Service Sector" hreflang="en" class="btn btn-green btn-sm p-2 mt-3" >READ MORE</a>
-      </div>
-   </div>
-</div>
-
-<div class="col-lg-3 d-flex align-items-stretch"style="margin-bottom:40px;">
-   <div class="card mx-auto card-shadow">
-      <a href="./track-udyam-certificate-online.php" alt="Udyam Certificate Track for Government Benefits"><img src="../assets/image/track-udyam-certificate-online.webp" alt="Track Udyam Certificate Online for Government Benefits" class="card-img-top">
-      <div class="card-body">
-         <h5 class="card-title">Udyam Certificate Track for Government Benefits</h5>
-         <p class="card-text">Easily track your Udyam Certificate online to confirm registration updates and secure uninterrupted access to valuable government schemes and MSME support.</p>
-         <a href="./track-udyam-certificate-online.php" alt="Udyam Certificate Track for Government Benefits" hreflang="en" class="btn btn-green btn-sm p-2 mt-3" >READ MORE</a>
-      </div>
-   </div>
-</div>
-
-<div class="col-lg-3 d-flex align-items-stretch"style="margin-bottom:40px;">
-   <div class="card mx-auto card-shadow">
-      <a href="./why-udyam-registration-is-essential-for-every-msme-in-india.php" alt="Udyam Certificate Track for Government Benefits"><img src="../assets/image/why-udyam-registration-is-essential-for-every-msme-in-india.webp" alt="Track Udyam Certificate Online for Government Benefits" class="card-img-top">
-      <div class="card-body">
-         <h5 class="card-title">Why Udyam Registration Is Essential for Every MSME in india</h5>
-         <p class="card-text">Udyam Registration is a must for Indian MSMEs seeking growth and support. Discover its benefits, eligibility, and importance for long-term business success.</p>
-         <a href="./why-udyam-registration-is-essential-for-every-msme-in-india.php" alt="Udyam Certificate Track for Government Benefits" hreflang="en" class="btn btn-green btn-sm p-2 mt-3" >READ MORE</a>
-      </div>
-   </div>
-</div>
-
-<div class="col-lg-3 d-flex align-items-stretch"style="margin-bottom:40px;">
-   <div class="card mx-auto card-shadow">
-      <a href="./udyam-registration-without-pan.php" alt="udyam-registration-without-PAN - UdyamGov"><img src="./image/udyam-registration-without-pan.webp" alt="Track Udyam Certificate Online for Government Benefits" class="card-img-top">
-      <div class="card-body">
-         <h5 class="card-title">Udyam Registration without PAN - UdyamGov</h5>
-         <p class="card-text">Learn how to apply for Udyam Registration without a PAN card. Discover eligibility, required documents, and the step-by-step process for MSME registration in India.</p>
-         <a href="./udyam-registration-without-pan.php" alt="udyam-registration-without-PAN - UdyamGov" hreflang="en" class="btn btn-green btn-sm p-2 mt-3" >READ MORE</a>
-      </div>
-   </div>
-</div>
-
-<div class="col-lg-3 d-flex align-items-stretch"style="margin-bottom:40px;">
-   <div class="card mx-auto card-shadow">
-      <a href="./how-udyam-msme-registration-helps-achieve-small-business-objectives.php" alt="how-udyam-msme-registration-helps-achieve-small-business-objectives"><img src="./image/how-udyam-msme-registration-helps-achieve-small-business-objectives.webp" alt="how-udyam-msme-registration-helps-achieve-small-business-objectives" class="card-img-top">
-      <div class="card-body">
-         <h5 class="card-title">How Udyam MSME Registration Helps Achieve Small Business Objectives</h5>
-         <p class="card-text">Learn how Udyam MSME Registration supports small businesses by improving access to government schemes, credit facilities, and growth opportunities to achieve business objectives.</p>
-         <a href="./how-udyam-msme-registration-helps-achieve-small-business-objectives.php" alt="how-udyam-msme-registration-helps-achieve-small-business-objectives" hreflang="en" class="btn btn-green btn-sm p-2 mt-3" >READ MORE</a>
-      </div>
-   </div>
-</div>
-
 </div>
 </div>
 

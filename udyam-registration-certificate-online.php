@@ -5,9 +5,9 @@
       <meta charset="UTF-8">
       <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
       <meta http-equiv="X-UA-Compatible" content="ie=edge">
-      <title>Udyam Registration Online 2026 | MSME Registration Services</title>
-      <meta name="description" content="Udyam Registration Online with Udyam Consultant an Independent private consultancy for the registration process, required document guidance with transparent pricing.">
-      <meta name="keywords" content="Udyam Registration, Udyam Certificate Portal, Apply for Udyam Online, Udyam Registration Online, Udyam Certificate Application, MSME Udyam Registration, Online Udyam Certificate, Udyam Registration Process, Udyam Portal Services, Apply for Udyam Certificate">
+      <title>Apply New Udyam Registration Certificate Online</title>
+      <meta name="description" content="Apply New Udyam Registration Online with a simple process and expert guidance from a Udyam Consultant to get an MSME certificate.">
+      <meta name="keywords" content="New Udyam registration, apply for Udyam registration online, MSME registration online, Udyam registration process, Udyam registration, Udyam certificate online, Apply New Udyam">
       <link rel="canonical" href="<?php echo $baseUrl; ?>" />
       <link rel="icon" href="/assets/img/favicon-udyam-registration.png" type="image/gif" sizes="16x16">
       <link rel="stylesheet" href="/assets/css/bootstrap.min.css">
@@ -17,8 +17,8 @@
       <meta name="author" content="UdyamGov">
       <meta name="robots" content="index, follow">
       <meta name="theme-color" content="#385067">
-      <meta property="og:title" content="Udyam Registration Online 2026 | MSME Registration Services" />
-      <meta property="og:description" content="Udyam Registration Online with Udyam Consultant an Independent private consultancy for the registration process, required document guidance with transparent pricing." />
+      <meta property="og:title" content="Apply New Udyam Registration Certificate Online" />
+      <meta property="og:description" content="Apply New Udyam Registration Online with a simple process and expert guidance from a Udyam Consultant to get an MSME certificate." />
       <meta property="og:url" content="<?php echo $baseUrl; ?>" />
       <meta property="og:type" content="website" />
       <meta property="og:image" content="<?php echo $baseUrl; ?>assets/img/favicon-udyam-registration.png" />
@@ -26,8 +26,8 @@
          {
          "@context": "https://schema.org",
          "@type": "WebPage",
-         "name": "Udyam Registration Online 2026 | MSME Registration Services",
-         "description": "Udyam Registration Online with Udyam Consultant an Independent private consultancy for the registration process, required document guidance with transparent pricing.",
+         "name": "Apply New Udyam Registration Certificate Online",
+         "description": "Apply New Udyam Registration Online with a simple process and expert guidance from a Udyam Consultant to get an MSME certificate.",
          "url": "<?php echo $baseUrl; ?>", 
          "potentialAction": {
             "@type": "Action",
@@ -86,8 +86,8 @@
     {
       "@context": "https://schema.org/",
       "@type": "Product",
-      "name": "Udyam Registration Online 2026 | MSME Registration Services",
-      "description": "Udyam Registration Online with Udyam Consultant an Independent private consultancy for the registration process, required document guidance with transparent pricing.",
+      "name": "Apply New Udyam Registration Certificate Online",
+      "description": "Apply New Udyam Registration Online with a simple process and expert guidance from a Udyam Consultant to get an MSME certificate.",
       "review": {
         "@type": "Review",
         "reviewRating": {

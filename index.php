@@ -5,14 +5,14 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
         <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-        <title>Udyam Registration & MSME Consultancy Services | Udyam Consultant</title>
+        <title>Udyam & MSME Registration Consultancy Services 2027</title>
         <meta
             name="description"
-            content="Udyam Consultant is a private consultancy offering Udyam Registration and MSME related services, including registration, updates, certificate access and other Udyam procedures."
+            content="Udyam Consultant offers Udyam & MSME registration services, including New registration, updates,Download Certificate and other Services."
         />
         <meta
             name="keywords"
-            content="Udyam Registration, Udyam Certificate Portal, Apply for Udyam Online, Udyam Registration Online, Udyam Certificate Application, MSME Udyam Registration, Online Udyam Certificate, Udyam Registration Process, Udyam Portal Services, Apply for Udyam Certificate"
+            content="Udyam Registration, Udyam Certificate Portal, Apply for Udyam Online, Udyam Registration Online, Udyam Certificate Application, MSME Registration, Online Udyam Certificate, Udyam Registration Process, Apply for Udyam Certificate, Udyam Registration Certificate"
         />
         <link rel="canonical" href="<?php echo $baseUrl; ?>" />
         <link rel="icon" href="/assets/img/favicon-udyam-registration.png" type="image/gif" sizes="16x16" />
@@ -23,10 +23,10 @@
         <meta name="author" content="UdyamGov" />
         <meta name="robots" content="index, follow" />
         <meta name="theme-color" content="#385067" />
-        <meta property="og:title" content="Udyam Registration & MSME Consultancy Services | Udyam Consultant" />
+        <meta property="og:title" content="Udyam & MSME Registration Consultancy Services 2027" />
         <meta
             property="og:description"
-            content="Udyam Consultant is a private consultancy offering Udyam Registration and MSME related services, including registration, updates, certificate access and other Udyam procedures."
+            content="Udyam Consultant offers Udyam & MSME registration services, including New registration, updates,Download Certificate and other Services."
         />
         <meta property="og:url" content="<?php echo $baseUrl; ?>" />
         <meta property="og:type" content="website" />
@@ -35,8 +35,8 @@
             {
                 "@context": "https://schema.org",
                 "@type": "WebPage",
-                "name": "Udyam Registration & MSME Consultancy Services | Udyam Consultant",
-                "description": "Udyam Consultant is a private consultancy offering Udyam Registration and MSME related services, including registration, updates, certificate access and other Udyam procedures.",
+                "name": "Udyam & MSME Registration Consultancy Services 2027",
+                "description": "Udyam Consultant offers Udyam & MSME registration services, including New registration, updates,Download Certificate and other Services.",
                 "url": "<?php echo $baseUrl; ?>",
                 "potentialAction": {
                     "@type": "Action",
@@ -96,8 +96,8 @@
             {
                 "@context": "https://schema.org/",
                 "@type": "Product",
-                "name": "Udyam Registration & MSME Consultancy Services | Udyam Consultant",
-                "description": "Udyam Consultant is a private consultancy offering Udyam Registration and MSME related services, including registration, updates, certificate access and other Udyam procedures.",
+                "name": "Udyam & MSME Registration Consultancy Services 2027",
+                "description": "Udyam Consultant offers Udyam & MSME registration services, including New registration, updates,Download Certificate and other Services.",
                 "review": {
                     "@type": "Review",
                     "reviewRating": {

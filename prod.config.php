@@ -21,7 +21,7 @@ if (!defined('PAYMENT_GATEWAY'))
 if($_SERVER['HTTP_HOST'] != 'localhost')
 {
     $webName = 'udyamconsultant.com';
-    $webNumber = '7970788665';
+    $webNumber = '9031675081';
     $webNameUpperCase = strtoupper($webName);
     $appKey = 'terigf1Number#';
     $mailPassword = 'skill@01Rs';
@@ -72,7 +72,7 @@ if($_SERVER['HTTP_HOST'] != 'localhost')
 } else {
 
     $webName = 'udyamconsultant.com';
-    $webNumber = '7970788665';
+    $webNumber = '9031675081';
     $webNameUpperCase = strtoupper($webName);
     $appKey = 'terigf1Number#';
     $mailPassword = 'skill@0Rs';

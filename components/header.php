@@ -105,12 +105,8 @@ $currentPage = basename($_SERVER['PHP_SELF']);
 }
 .old-marquee {
     background-color: var(--theme-orange); /* Orange Marquee */
-    color: #ffffff;
-    font-size: 13px;
-}
-.old-marquee a {
-    color: #ffffff;
-    text-decoration: underline;
+    font-size: 14px;
+    font-weight: 600;
 }
 @media (max-width: 991px) {
     .old-nav-item {
@@ -185,12 +181,16 @@ $currentPage = basename($_SERVER['PHP_SELF']);
                 <li class="nav-item old-nav-item"><a class="nav-link old-nav-link <?php echo ($currentPage == 'print-udyam-registration-certificate-online.php') ? 'active' : ''; ?>" href="/print-udyam-registration-certificate-online.php">PRINT UDYAM CERTIFICATE</a></li>
                 <li class="nav-item old-nav-item"><a class="nav-link old-nav-link <?php echo ($currentPage == 'update-udyam-registration-certificate-online.php') ? 'active' : ''; ?>" href="/update-udyam-registration-certificate-online.php">UPDATE UDYAM CERTIFICATE</a></li>
                 <li class="nav-item old-nav-item"><a class="nav-link old-nav-link <?php echo ($currentPage == 'cancel-udyam-registration-certificate-online.php') ? 'active' : ''; ?>" href="/cancel-udyam-registration-certificate-online.php">CANCEL UDYAM REGISTRATION</a></li>
-                <li class="nav-item old-nav-item"><a class="nav-link old-nav-link <?php echo ($currentPage == 'msme-sample-certificate.php') ? 'active' : ''; ?>" href="/msme-sample-certificate.php">SAMPLE CERTFICATE</a></li>
+
+                <li class="nav-item old-nav-item"><a class="nav-link old-nav-link <?php echo ($currentPage == 'forgot-udyam-number.php') ? 'active' : ''; ?>" href="/forgot-udyam-number.php">FORGOT UDYAM NUMBER</a></li>
+                <li class="nav-item old-nav-item"><a class="nav-link old-nav-link <?php echo ($currentPage == 'udyam-annexure-certificate-download.php') ? 'active' : ''; ?>" href="/udyam-annexure-certificate-download.php">UDYAM ANNEXURE CERTIFICATE</a></li>
+
+                <!-- <li class="nav-item old-nav-item"><a class="nav-link old-nav-link <?php echo ($currentPage == 'msme-sample-certificate.php') ? 'active' : ''; ?>" href="/msme-sample-certificate.php">SAMPLE CERTFICATE</a></li> -->
             </ul>
         </div>
     </nav>
 </header>
 
 <marquee class="py-2 m-0 old-marquee">
-    <strong>Disclaimer:</strong> This website is owned and operated by <strong>Olfant Company, a private consultancy firm</strong>. We are not a Government Department and are not affiliated with or representing any Government official or department. <strong>Udyam Registration is free on the official Government portal</strong>: <a href="http://udyamregistration.gov.in" target="_blank" style="color: #ffeb3b;">udyamregistration.gov.in</a>. For any queries, please contact us at <strong>9031675081</strong>.
+    Udyam Consultant is a private consultancy Website operated by Olfant. We are not affiliated with any Government department. Udyam Registration is free on the official Government portal. For queries, call - 9031675081 /  Email - <a href="mailto:care@udyamconsultant.com">care@udyamconsultant.com</a>
 </marquee>

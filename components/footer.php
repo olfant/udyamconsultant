@@ -97,13 +97,12 @@
         <div class="row justify-content-center">
             
             <!-- Column 1: Quick Links -->
-            <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+            <!-- <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
                 <h5>Quick Links</h5>
                 <ul>
                     <li><a href="/udyam-online-registration.php">Udyam Information Form</a></li>
-                    <li><a href="/udyam-matters-experts-registration.php">Udyam Matters Experts Registration</a></li>
                 </ul>
-            </div>
+            </div> -->
 
             <!-- Column 2: Useful Links -->
             <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
@@ -114,8 +113,6 @@
                     <li><a href="/privacy-policy.php">Privacy Policy</a></li>
                     <li><a href="/terms-and-condition.php">Terms &amp; Conditions</a></li>
                     <li><a href="/cancellation-and-refund-policy.php">Refund Policy</a></li>
-                    <li><a href="/list-of-experts.php">List Of Experts</a></li>
-                    <li><a href="#">Pricing</a></li>
                 </ul>
             </div>
 
@@ -157,7 +154,7 @@
 
     <!-- Copyright Banner (Green) -->
     <div class="footer-copyright">
-        &copy; 2025 All Rights Reserved.
+        &copy; <?php echo date('Y'); ?> All Rights Reserved.
     </div>
 </footer>
 
