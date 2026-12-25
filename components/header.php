@@ -192,5 +192,5 @@ $currentPage = basename($_SERVER['PHP_SELF']);
 </header>
 
 <marquee class="py-2 m-0 old-marquee">
-    Udyam Consultant is a private consultancy Website operated by Olfant. We are not affiliated with any Government department. Udyam Registration is free on the official Government portal. For queries, call - 9031675081 /  Email - <a href="mailto:care@udyamconsultant.com">care@udyamconsultant.com</a>
+    Udyam Consultant is a private consultancy Website operated by Olfant Corporation. We are not affiliated with any Government department. Udyam Registration is free on the official Government portal. For queries, call - 9031675081 /  Email - <a href="mailto:care@udyamconsultant.com">care@udyamconsultant.com</a>
 </marquee>

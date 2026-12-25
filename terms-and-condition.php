@@ -218,7 +218,7 @@
         <h2>5. Limited Responsibilities and Conflict Resolution Method</h2>
         <h3>Limitation of Liability:</h3>
         <ul>
-            <li>OLfant is not liable for any indirect, incidental, or consequential damages caused by improper use of our services.</li>
+            <li>Olfant Corporation is not liable for any indirect, incidental, or consequential damages caused by improper use of our services.</li>
             <li>When the user pays the service fee and wants a refund, our liability is limited. And after a thorough investigation, we refund on our terms and conditions.</li>
             <li>We do not guarantee the accuracy or completeness of the information if it is provided by the user or a third-party source.</li>
         </ul>
