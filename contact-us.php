@@ -207,7 +207,7 @@
                 <div class="col-md-4 mb-4 mb-md-0">
                     <h4 class="mb-3" style="color: var(--theme-green); font-weight: bold;">Owned By</h4>
                     <p class="mb-0">
-                        <img src="https://olfant.com/assets/images/fav-icon/favicon-32.png" alt="Olfant Corporation" style="width: 80px; height: auto; margin-bottom: 10px;">
+                        
                         <div class="text-muted">(Partnership Firm)</div>
                     </p>
                 </div>
