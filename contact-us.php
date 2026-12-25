@@ -207,9 +207,7 @@
                 <div class="col-md-4 mb-4 mb-md-0">
                     <h4 class="mb-3" style="color: var(--theme-green); font-weight: bold;">Owned By</h4>
                     <p class="mb-0">
-                        <a href="https://olfant.com">
-                            <img src="https://olfant.com/assets/images/fav-icon/favicon-32.png" alt="Olfant" style="width: 80px; height: auto; margin-bottom: 10px;">
-                        </a>
+                        <img src="https://olfant.com/assets/images/fav-icon/favicon-32.png" alt="Olfant Corporation" style="width: 80px; height: auto; margin-bottom: 10px;">
                         <div class="text-muted">(Partnership Firm)</div>
                     </p>
                 </div>
@@ -223,7 +221,7 @@
                 <div class="col-md-4">
                     <h4 class="mb-3" style="color: var(--theme-green); font-weight: bold;">Address</h4>
                     <p class="text-muted" style="line-height: 1.6;">
-                        2nd floor (Olfant), Kaizen Heights,<br>
+                        2nd floor (Olfant Corporation), Kaizen Heights,<br>
                         Tata Kandra Main Road, N-395 & N-396,<br>
                         Adityapur Industrial Area, Saraikela Kharsawan,<br>
                         Jharkhand, India - 832109

@@ -29,7 +29,7 @@ if(isset($_GET['page']) && $_GET['page'] == 1){header('Location: /blog/');}
       <script src="/assets/js/bootstrap.min.js"></script>
       <link rel="stylesheet" href="/assets/css/bootstrap.min.css">
       <link rel="stylesheet" href="/assets/css/main.css">
-      <meta name="author" content="OLfant">
+      <meta name="author" content="Olfant Corporation">
       <meta name="robots" content="index, follow">
       <meta name="theme-color" content="#051547">
       <meta property="og:title" content="Udyam Related Blog | Guides & Updates" />

@@ -15,7 +15,7 @@
     <script src="/assets/js/bootstrap.min.js"></script>
     <link rel="stylesheet" href="/assets/css/bootstrap.min.css">
     <link rel="stylesheet" href="/assets/css/main.css">
-    <meta name="author" content="OLfant">
+    <meta name="author" content="Olfant Corporation">
       <meta name="robots" content="index, nofollow">
 <meta name="theme-color" content="#385067">
          <meta property="og:title" content="About Us">
