@@ -115,7 +115,7 @@
             "serviceType": "Business Private Consultancy",
             "provider": {
                 "@type": "Organization",
-                "name": "Olfant Corporation",
+                "name": "udyamconsultant.com",
                 "url": "<?php echo $baseUrl; ?>about-us.php"
             },
             "areaServed": {
@@ -161,7 +161,7 @@
         "address": {
         "@type": "PostalAddress",
         "streetAddress": "",
-        "addressLocality": "2nd floor (Olfant Corporation), Kaizen Heights, Tata Kandra Main Road, N-395 & N-396, Adityapur Industrial Area, Saraikela Kharsawan, Jharkhand, India",
+        "addressLocality": "2nd floor (udyamconsultant.com), Kaizen Heights, Tata Kandra Main Road, N-395 & N-396, Adityapur Industrial Area, Saraikela Kharsawan, Jharkhand, India",
         "addressCountry": "IND",
         "addressRegion": "Jharkhand",
         "postalCode": "832109"
@@ -179,7 +179,7 @@
         "dateModified": "2026-08-06",
         "publisher": {
             "@type": "Organization",
-            "name": "Olfant Corporation"
+            "name": "udyamconsultant.com"
         }
         }
     </script>
@@ -207,7 +207,7 @@
                 <li>Reliable, transparent, and customer-focused services</li>
             </ul>
 
-            <p>At <strong><a href="/">udyamconsultant.com</a></strong> <span style="margin:0;"><strong>A unit of Olfant Corporation</strong> (GSTIN: 20AAJFO6774G1Z6)</span> , we are committed to helping you grow your business by ensuring you meet all MSME requirements with ease. Get in touch with us today to start your Udyam registration process!</p>
+            <p>At <strong><a href="/">udyamconsultant.com</a></strong> <span style="margin:0;"><strong>A unit of udyamconsultant.com</strong></span> , we are committed to helping you grow your business by ensuring you meet all MSME requirements with ease. Get in touch with us today to start your Udyam registration process!</p>
         </section>
   <p class="card-text" style="margin-top: 30px;">
     <p>

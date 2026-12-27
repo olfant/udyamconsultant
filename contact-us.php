@@ -221,7 +221,7 @@
                 <div class="col-md-4">
                     <h4 class="mb-3" style="color: var(--theme-green); font-weight: bold;">Address</h4>
                     <p class="text-muted" style="line-height: 1.6;">
-                        2nd floor (Olfant Corporation), Kaizen Heights,<br>
+                        2nd floor (udyamconsultant.com), Kaizen Heights,<br>
                         Tata Kandra Main Road, N-395 & N-396,<br>
                         Adityapur Industrial Area, Saraikela Kharsawan,<br>
                         Jharkhand, India - 832109
