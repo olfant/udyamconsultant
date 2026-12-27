@@ -207,7 +207,7 @@
                 <li>Reliable, transparent, and customer-focused services</li>
             </ul>
 
-            <p>At <strong><a href="/">udyamconsultant.com</a></strong> <span style="margin:0;"><strong>A unit of udyamconsultant.com</strong></span> , we are committed to helping you grow your business by ensuring you meet all MSME requirements with ease. Get in touch with us today to start your Udyam registration process!</p>
+            <p>At <strong><a href="/">udyamconsultant.com</a></strong> <span style="margin:0;"><strong>[A unit of startupindiaonline.com Firm]</strong></span> , we are committed to helping you grow your business by ensuring you meet all MSME requirements with ease. Get in touch with us today to start your Udyam registration process!</p>
         </section>
   <p class="card-text" style="margin-top: 30px;">
     <p>
